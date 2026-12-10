@@ -1,7 +1,0 @@
-﻿Wykonane zadania:
-1. Określenie wymagań funkcjonalnych i zalozeń calości projektu według zasad design thinking w grupie
-2. Określenie wymagań funkcjonalnych i zalozeń prototypu wysylania wiadomosci mailowych przez AI
-3. Przygotowanie mechanizmu wysylania wiadomosci email przez agenta AI
-
-Kompetencja możliwa do poświadczenia:
-Umiejętność okreslania wymagan i architektury zgodnie z zasadami design thinking oraz umiejętność projektowania i tworzenia prototypowej aplikacji komunikacyjnej za posrednictwem email
